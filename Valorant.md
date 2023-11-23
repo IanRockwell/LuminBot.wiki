@@ -1,6 +1,12 @@
-# Valorant Commands
+# Valorant Integration
 
-## `!valorantset`
+The Valorant integration in this Twitch bot allows streamers to integrate and display information about their Valorant account during streams.
+
+---
+
+## Valorant Commands
+
+### `!valorantset`
 
 Command for configuring the linked Valorant account.
 
@@ -8,15 +14,15 @@ Command for configuring the linked Valorant account.
 - `region` (string): The Valorant region.
 - `user` (string): The Valorant account user (name#discriminator).
 
-## `!valorantunset`
+### `!valorantunset`
 
 Command for unconfiguring the linked Valorant account.
 
-## `!record`
+### `!record`
 
 Command for viewing the streamer's win/loss record for the current stream.
 
-## `!radiant`
+### `!radiant`
 
 Command for viewing the current Radiant threshold in Valorant.
 
