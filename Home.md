@@ -6,6 +6,7 @@ Each game/feature's respective wiki will contain all commands related to that fe
 
 ## Games
 
+- [Rank](https://github.com/IanRockwell/LuminBot/wiki/Rank)
 - [Valorant](https://github.com/IanRockwell/LuminBot/wiki/Valorant)
 - [osu!](#osu)
 
