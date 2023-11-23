@@ -18,15 +18,15 @@ Command for configuring the linked Valorant account.
 
 Command for unconfiguring the linked Valorant account.
 
-### `!record` (toggle this feature with `!ft <enable/disable> record)
+### `!record` (toggle with: `!ft <enable/disable> record)
 
 Command for viewing the streamer's win/loss record for the current stream.
 
-### `!radiant` (toggle this feature with `!ft <enable/disable> radiant)
+### `!radiant` (toggle with: `!ft <enable/disable> radiant)
 
 Command for viewing the current Radiant threshold in Valorant.
 
-### `Win/Loss Notification` (toggle this feature with `!ft <enable/disable> winlossnoti)
+### `Win/Loss Notification` (toggle with: `!ft <enable/disable> winlossnoti)
 *toggle this feature with `!ft <enable/disable> winlossnoti`*
 
 This is a notification sent after you play a competitive game of valorant that gives you information about the game such as:
