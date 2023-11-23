@@ -24,17 +24,6 @@ Command for viewing the streamer's win/loss record for the current stream.
 
 Command for viewing the current Radiant threshold in Valorant.
 
-**Usage:**
-
----
-
-## How to Use
-
-1. Use `!valorantset` to link your Valorant account to the stream.
-2. Use `!record` to check your win/loss record for the current stream.
-3. Use `!radiant` to check the current Radiant threshold in Valorant.
-4. Use `!valorantunset` to unlink your Valorant account.
-
 ---
 
 ## Additional Information
