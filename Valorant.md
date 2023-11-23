@@ -27,7 +27,6 @@ Command for viewing the streamer's win/loss record for the current stream.
 Command for viewing the current Radiant threshold in Valorant.
 
 ### `Win/Loss Notification` (toggle with: `!ft <enable/disable> winlossnoti)
-*toggle this feature with `!ft <enable/disable> winlossnoti`*
 
 This is a notification sent after you play a competitive game of valorant that gives you information about the game such as:
 - RR gained and/or lost
