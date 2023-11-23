@@ -1,28 +1,22 @@
-### `!valorantset`
+> ### `!valorantset`
+>
+> Command for configuring the linked Valorant account.
+> 
+> **Parameters:**
+> - `region` (string): The Valorant region.
+> - `user` (string): The Valorant account user (name#discriminator).
 
-Command for configuring the linked Valorant account.
+> ### `!valorantunset`
+> 
+> Command for unconfiguring the linked Valorant account.
 
-**Parameters:**
-- `region` (string): The Valorant region.
-- `user` (string): The Valorant account user (name#discriminator).
+> ### `!record`
+> 
+> Command for viewing the streamer's win/loss record for the current stream.
 
-**Usage:**
-
-### `!valorantunset`
-
-Command for unconfiguring the linked Valorant account.
-
-**Usage:**
-
-### `!record`
-
-Command for viewing the streamer's win/loss record for the current stream.
-
-**Usage:**
-
-### `!radiant`
-
-Command for viewing the current Radiant threshold in Valorant.
+> ### `!radiant`
+> 
+> Command for viewing the current Radiant threshold in Valorant.
 
 ---
 
