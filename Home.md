@@ -54,8 +54,5 @@
             <li>Coming Soon...</a></li>
         </ul>
     </section>
-    <footer>
-        <p>© 2023 Your Twitch Bot</p>
-    </footer>
 </body>
 </html>
