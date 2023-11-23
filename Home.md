@@ -4,7 +4,7 @@ Welcome to the documentation for Your Twitch Bot, a versatile Twitch bot that al
 
 ## Games
 
-- [Valorant](#valorant)
+- [Valorant](https://github.com/IanRockwell/LuminBot/wiki/Valorant)
 - [osu!](#osu)
 
 ## Non-Game Features
