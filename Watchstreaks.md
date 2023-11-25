@@ -1,6 +1,6 @@
-# Watchstreak Command
+# Watchstreaks
 
-The Watchstreak command allows tracking and displaying the watchstreak of users in a Twitch channel.
+The Watchstreak feature allows tracking and displaying the watchstreak of users in a Twitch channel.
 
 ---
 
