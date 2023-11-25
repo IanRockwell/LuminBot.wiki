@@ -12,6 +12,7 @@ View the current watchstreak for the user in the linked osu! channel.
 
 **Aliases:**
 - `!watchstreak`
+- `!watchstreaks`
 - `!ws`
 
 ---
