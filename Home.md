@@ -11,5 +11,6 @@ Each game/feature's respective wiki will contain all commands related to that fe
 - More Coming Soon...
 
 ## Non-Game Features
+- [Watchstreaks](placeholder)
 
 - Coming Soon...
