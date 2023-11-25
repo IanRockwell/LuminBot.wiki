@@ -12,4 +12,4 @@ View the streamer's current rank for all games that are linked.
 
 **Aliases:**
 - `!rr`
-- `elo`
+- `!elo`
