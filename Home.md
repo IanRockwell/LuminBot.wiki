@@ -12,5 +12,6 @@ Each game/feature's respective wiki will contain all commands related to that fe
 
 ## Non-Game Features
 - [Watchstreaks](https://github.com/IanRockwell/LuminBot/wiki/Watchstreaks)
+- [Firsts](https://github.com/IanRockwell/LuminBot/wiki/Firsts)
 
 - More Coming Soon...
