@@ -24,3 +24,6 @@ Command for viewing the information related to the map the streamer last played.
 ### `!profile` (toggle with: `!ft <enable/disable> osu.profile`)
 
 Command for viewing the information related to the linked osu! account.
+
+**Aliases:**
+- `!osu`
