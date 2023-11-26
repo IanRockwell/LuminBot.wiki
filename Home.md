@@ -8,6 +8,7 @@ Each game/feature's respective wiki will contain all commands related to that fe
 
 - [Rank](https://github.com/IanRockwell/LuminBot/wiki/Rank)
 - [Valorant](https://github.com/IanRockwell/LuminBot/wiki/Valorant)
+- [osu!](https://github.com/IanRockwell/LuminBot/wiki/osu!)
 - More Coming Soon...
 
 ## Non-Game Features
