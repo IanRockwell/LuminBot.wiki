@@ -14,6 +14,8 @@ Check the number of firsts you've accumulated in the channel.
 **Aliases:**
 - `!first`
 
+---
+
 ### `!firsts top`
 *Toggle with: `!ft <enable/disable> firsts`*
 
