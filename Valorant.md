@@ -44,5 +44,3 @@ Receive notifications after playing a competitive game of Valorant. Includes inf
 
 - Linked Valorant account information includes the region and user.
 - Notifications for win/loss are sent every 60 seconds.
-
-Enhance your Valorant streams with real-time account information and engaging notifications. Happy gaming!
