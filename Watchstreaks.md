@@ -1,22 +1,26 @@
 # Watchstreaks
 
-The Watchstreak feature allows tracking and displaying the watchstreak of users in a Twitch channel.
+Immerse your Twitch community in a fun and engaging experience with the Watchstreaks feature. Keep track of and display users' watchstreaks effortlessly during your streams.
 
 ---
 
 ## Commands
 
-### `!watchstreak` (toggle with: `!ft <enable/disable> watchstreaks`)
+### `!watchstreak`
+*Toggle with: `!ft <enable/disable> watchstreaks`*
 
-View the current watchstreak for the user in the channel.
+View your current watchstreak in the channel.
 
 **Aliases:**
 - `!watchstreaks`
 - `!ws`
 
-### `!watchstreak top` (toggle with: `!ft <enable/disable> watchstreaks`)
+---
 
-View the top 10 active watchstreaks in the channel.
+### `!watchstreak top`
+*Toggle with: `!ft <enable/disable> watchstreaks`*
+
+Explore the top 10 active watchstreaks in the channel.
 
 **Aliases:**
 - `!watchstreaks top`
@@ -26,7 +30,7 @@ View the top 10 active watchstreaks in the channel.
 
 ## Usage
 
-1. Use `!watchstreaks` to view your current watchstreak.
-2. Use `!watchstreaks top` to view the top 10 watchstreaks.
-3. The watchstreak is automatically updated as you type in a live stream chat.
-4. Watchstreak announcements are made in the channel when a user reaches a multiple of 5 in their watchstreak.
+1. Utilize `!watchstreaks` to keep an eye on your current watchstreak.
+2. Dive into the competitive spirit by checking out the top 10 watchstreaks with `!watchstreaks top`.
+3. Watchstreaks are automatically updated as you actively participate in the live stream chat.
+4. Experience the excitement with channel announcements when a user reaches a multiple of 5 in their watchstreak.
