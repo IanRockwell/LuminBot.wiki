@@ -2,9 +2,9 @@
 
 Welcome to the Firsts Tracker feature! Keep tabs on the first users to engage in your Twitch channel with our streamlined tracking system.
 
----
-
 ## Commands
+
+---
 
 ### `!firsts`
 *Toggle with: `!ft <enable/disable> firsts`*
