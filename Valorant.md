@@ -2,9 +2,8 @@
 
 Enhance your Valorant streaming experience with the Valorant integration in this Twitch bot. Easily display information about your Valorant account and in-game performance during your streams.
 
----
-
 ## Valorant Commands
+---
 
 ### `!valorantset`
 *Configure your linked Valorant account.*
