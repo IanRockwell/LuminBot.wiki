@@ -2,7 +2,7 @@
 
 Elevate your streaming experience with the osu! integration in this Twitch bot. Easily showcase information about your osu! account and plays during your streams with minimal setup required.
 
-## osu! Commands
+## Commands
 ---
 
 ### `!osuset`
