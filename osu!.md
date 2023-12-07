@@ -1,29 +1,45 @@
 # osu! Integration
 
-The osu! integration in this Twitch bot allows streamers to integrate and display information about their osu! account and plays during streams, with minimal setup required.
-
----
+Elevate your streaming experience with the osu! integration in this Twitch bot. Easily showcase information about your osu! account and plays during your streams with minimal setup required.
 
 ## osu! Commands
+---
 
 ### `!osuset`
-
-Command for configuring the linked osu! account.
+*Configure your linked osu! account.*
 
 **Parameters:**
 - `username` (string): The username of the osu! account.
 
+---
+
 ### `!osuunset`
+*Unconfigure your linked osu! account.*
 
-Command for unconfiguring the linked osu! account.
+---
 
-### `!map` (toggle with: `!ft <enable/disable> osu.map`)
+### `!map`
+*Toggle with: `!ft <enable/disable> osu.map`*
 
-Command for viewing the information related to the map the streamer last played. Displays mods, star rating and PP values, as well as provides a link to the map.
+View information about the map you last played. Get details on mods, star rating, PP values, and a direct link to the map.
 
-### `!profile` (toggle with: `!ft <enable/disable> osu.profile`)
+---
 
-Command for viewing the information related to the linked osu! account.
+### `!profile`
+*Toggle with: `!ft <enable/disable> osu.profile`*
+
+View information about your linked osu! account.
 
 **Aliases:**
 - `!osu`
+
+---
+
+## Usage
+
+1. Set up your osu! account with `!osuset`.
+2. Toggle the display of map information with `!map`.
+3. Toggle the display of your osu! profile information with `!profile`.
+4. Unconfigure your linked osu! account anytime with `!osuunset`.
+
+Enhance your streaming visuals and engage your viewers with the osu! integration. Happy streaming!
