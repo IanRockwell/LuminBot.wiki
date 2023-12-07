@@ -2,9 +2,9 @@
 
 Effortlessly consolidate your gaming achievements with the global rank command. Sync multiple games into a single `!rank` command for a comprehensive overview.
 
----
-
 ## Commands
+
+---
 
 ### `!rank`
 *Toggle with: `!ft <enable/disable> rank`*
