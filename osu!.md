@@ -41,5 +41,3 @@ View information about your linked osu! account.
 2. Toggle the display of map information with `!map`.
 3. Toggle the display of your osu! profile information with `!profile`.
 4. Unconfigure your linked osu! account anytime with `!osuunset`.
-
-Enhance your streaming visuals and engage your viewers with the osu! integration. Happy streaming!
