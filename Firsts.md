@@ -33,5 +33,3 @@ Discover the top 10 users with the most firsts in the channel.
 
 **Note:** Firsts are automatically tracked for the initial user to type in the chat during a stream.
 
-Enjoy the competitive spirit and engagement in your Twitch community with the Firsts Tracker!
-
