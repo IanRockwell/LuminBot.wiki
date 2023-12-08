@@ -35,9 +35,20 @@ View information about your linked osu! account.
 
 ---
 
+### `!recent`
+*Command for viewing the player's recent play.*
+
+**Aliases:**
+- `!rs`
+
+Displays information about your most recent osu! play. Includes details such as map title, difficulty, star rating, mods, accuracy, and more.
+
+---
+
 ## Usage
 
 1. Set up your osu! account with `!osuset`.
 2. Toggle the display of map information with `!map`.
 3. Toggle the display of your osu! profile information with `!profile`.
-4. Unconfigure your linked osu! account anytime with `!osuunset`.
+4. Check your most recent play with `!recent`.
+5. Unconfigure your linked osu! account anytime with `!osuunset`.
