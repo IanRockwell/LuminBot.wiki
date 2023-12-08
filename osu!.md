@@ -38,12 +38,10 @@ View information about your linked osu! account.
 ### `!recent`
 *Toggle with: `!ft <enable/disable> osu.recent`*
 
-Command for viewing the player's recent play.
+Displays information about your most recent osu! play. Includes details such as map title, difficulty, star rating, mods, accuracy, and more.
 
 **Aliases:**
 - `!rs`
-
-Displays information about your most recent osu! play. Includes details such as map title, difficulty, star rating, mods, accuracy, and more.
 
 ---
 
