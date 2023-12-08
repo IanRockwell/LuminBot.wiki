@@ -36,7 +36,9 @@ View information about your linked osu! account.
 ---
 
 ### `!recent`
-*Command for viewing the player's recent play.*
+*Toggle with: `!ft <enable/disable> osu.recent`*
+
+Command for viewing the player's recent play.
 
 **Aliases:**
 - `!rs`
