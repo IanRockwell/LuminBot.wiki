@@ -4,6 +4,10 @@ Welcome to the documentation for Your Twitch Bot, a versatile Twitch bot that al
 
 Each game/feature's respective wiki will contain all commands related to that feature.
 
+# Register👋
+
+### [To register simply type !register in the bot's chat!](https://www.twitch.tv/LuminBotTV)
+
 ## Games
 
 - [Rank](https://github.com/IanRockwell/LuminBot/wiki/Rank)
