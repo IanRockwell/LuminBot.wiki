@@ -80,7 +80,7 @@ Use the following placeholders in custom command messages for dynamic content:
       - `!cmd add !brimquote Random Brimstone Valorant quote: {urlfetch https://pastebin.com/raw/YhrALJYL line random}`
     - JSON Examples:
       - `!cmd add !chucknorris Random Chunk Norris joke: {urlfetch https://api.chucknorris.io/jokes/random json value}`
-      - `!cmd add !dadjoke Random dad joke: {urlfetch https://icanhazdadjoke.com/slack json attachments[0].text}`
+      - `!cmd add !dadjoke Random dad joke: {urlfetch https://icanhazdadjoke.com/slack json attachments.0.text}`
 
 ---
 
