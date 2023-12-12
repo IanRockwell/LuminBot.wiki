@@ -15,13 +15,13 @@ Manage custom commands for your Twitch channel.
 - `!cmd`
 
 **Sub-commands:**
-- `!add <name> <message>`: Add a new custom command.
-- `!edit <name> <sub-command>`: Edit an existing custom command.
-- `!remove <name>`: Remove a custom command.
-- `!list`: List all custom commands.
+- `add <name> <message>`: Add a new custom command.
+- `edit <name> <sub-command>`: Edit an existing custom command.
+- `remove <name>`: Remove a custom command.
+- `list`: List all custom commands.
 
 **Examples:**
-- `!cmd add !greeting Hello, {user}! Welcome to the stream!`
+- `!cmd add !greeting Hello, {touser}! Welcome to the stream!`
 - `!cmd edit !greeting message Updated message for the greeting command!`
 - `!cmd remove !greeting`
 - `!cmd list`
@@ -33,7 +33,7 @@ Manage custom commands for your Twitch channel.
 1. **Add a Command:**
    - Use `!command add <name> <message>` to create a new custom command.
    - Replace `<name>` with the command name and `<message>` with the response message.
-   - Example: `!command add !greet Hello, {user}!`
+   - Example: `!command add !greet Hello, {touser}!`
 
 2. **Edit a Command:**
    - Use `!command edit <name> <sub-command>` to modify an existing custom command.
