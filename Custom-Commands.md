@@ -85,7 +85,7 @@ Manage custom commands for your Twitch channel.
 
 - **Placeholders:**
   - Use `{user}`, `{touser}`, `{count}` in messages for dynamic content.
-  - Example: `!command add !greet Hello, {user}! You've used this command {count} times!`
+  - Example: `!command add !greet Hello, {touser}! You've used this command {count} times!`
 
 - **URL Fetching:**
   - Use `{urlfetch <URL>}` to dynamically fetch content from a URL.
