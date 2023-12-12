@@ -72,9 +72,15 @@ Use the following placeholders in custom command messages for dynamic content:
 - **URL Fetching:**
   - Use `{urlfetch <URL>}` to dynamically fetch content from a URL.
   - Examples: 
-    - `!cmd add !pastebin Example pastebin text: {urlfetch https://pastebin.com/raw/tB8udm9Y}`
-    - `!cmd add !chucknorris Random Chunk Norris joke: {urlfetch https://api.chucknorris.io/jokes/random json value}`
-    - `!cmd add !dadjoke Random dad joke: {urlfetch https://icanhazdadjoke.com/slack json attachments[0].text}`
+    - Plain Text Examples:
+      - `!cmd add !pastebin Example pastebin text: {urlfetch https://pastebin.com/raw/tB8udm9Y}`
+    - Line Specific Examples:
+      - `!cmd add !firstline The first line in the pastebin is: {urlfetch https://pastebin.com/raw/gfBvHUfZ line 1}`
+      - `!cmd add !8ball {urlfetch https://pastebin.com/raw/ptiL2Byg line random}`
+      - `!cmd add !brimquote Random Brimstone Valorant quote: {urlfetch https://pastebin.com/raw/YhrALJYL line random}`
+    - JSON Examples:
+      - `!cmd add !chucknorris Random Chunk Norris joke: {urlfetch https://api.chucknorris.io/jokes/random json value}`
+      - `!cmd add !dadjoke Random dad joke: {urlfetch https://icanhazdadjoke.com/slack json attachments[0].text}`
 
 ---
 
