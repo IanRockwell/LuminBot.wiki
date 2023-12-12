@@ -57,11 +57,24 @@ Manage custom commands for your Twitch channel.
 
 ---
 
-## Note
+## Placeholders
 
-- Ensure that the `customcommands` feature is not disabled in the channel preferences.
-- The `{user}`, `{touser}`, and `{count}` placeholders can be used in command messages.
-- Use `{urlfetch <URL>}` to fetch content from a URL (rate-limited).
+Use the following placeholders in custom command messages for dynamic content:
+
+- `{user}`: Replaced with the username of the user triggering the command.
+- `{touser}`: Replaced with the username of the target user (if applicable).
+- `{count}`: Replaced with the number of times the command has been triggered.
+
+---
+
+## Advanced Usage
+
+- **URL Fetching:**
+  - Use `{urlfetch <URL>}` to dynamically fetch content from a URL.
+  - Examples: 
+    - `!cmd add !pastebin Example pastebin text: {urlfetch https://pastebin.com/raw/tB8udm9Y}`
+    - `!cmd add !chucknorris Random Chunk Norris joke: {urlfetch https://api.chucknorris.io/jokes/random json value}`
+    - `!cmd add !dadjoke Random dad joke: {urlfetch https://icanhazdadjoke.com/slack json attachments[0].text}`
 
 ---
 
@@ -79,17 +92,5 @@ Manage custom commands for your Twitch channel.
 4. **Listing All Commands:**
    - `!cmd list`
 
----
-
-## Advanced Usage
-
-- **Placeholders:**
-  - Use `{user}`, `{touser}`, `{count}` in messages for dynamic content.
-  - Example: `!command add !greet Hello, {touser}! You've used this command {count} times!`
-
-- **URL Fetching:**
-  - Use `{urlfetch <URL>}` to dynamically fetch content from a URL.
-  - Example: `!command add !news The latest news: {urlfetch https://news.example.com/latest}`
-
-- **User Levels:**
-  - Set user levels (`Everyone`, `Subscriber`, `VIP`, `Moderator`, `Streamer`) to control who can use specific commands.
+5. **URL Fetching - Basic Example:**
+   - `!command add !quote {urlfetch https://api.example.com/quotes}`
