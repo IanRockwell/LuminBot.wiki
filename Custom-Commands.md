@@ -81,6 +81,7 @@ Use the following placeholders in custom command messages for dynamic content:
     - JSON Examples:
       - `!cmd add !chucknorris Random Chunk Norris joke: {urlfetch https://api.chucknorris.io/jokes/random json value}`
       - `!cmd add !dadjoke Random dad joke: {urlfetch https://icanhazdadjoke.com/slack json attachments.0.text}`
+- *Note: Each channel has a rate limit of __three__ urlfetches per minute.*
 
 ---
 
