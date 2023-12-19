@@ -28,6 +28,17 @@ Explore the top 10 active watchstreaks in the channel.
 
 ---
 
+### `!watchstreak recordtop`
+*Toggle with: `!ft <enable/disable> watchstreaks`*
+
+Explore the top 10 all time watchstreaks ever on the channel.
+
+**Aliases:**
+- `!watchstreaks recordtop`
+- `!ws recordtop`
+
+---
+
 ## Usage
 
 1. Utilize `!watchstreaks` to keep an eye on your current watchstreak.
