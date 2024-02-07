@@ -35,6 +35,7 @@ View the current Radiant threshold in Valorant.
 
 ### `!lastgame`
 _This command will only work while the streamer is live_
+
 *Toggle with: `!ft <enable/disable> valorant.lastgame`*
 
 View the last game played.
